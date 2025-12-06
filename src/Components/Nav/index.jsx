@@ -1,7 +1,15 @@
 import { navItems } from "../../Mock/data";
-import {Fragment} from "react";
+import {Fragment, useState} from "react";
 
 const Nav = () => {
+  const [resourcesItemsClass, setResourcesItemsClass] = useState("resourcesItems-inactive");
+
+  const btnResourcesOnClick = () => {
+    resourcesItemsClass === "resourcesItems-inactive"
+    ? setResourcesItemsClass("")
+    : setResourcesItemsClass("resourcesItems-inactive");
+  }
+
   return (
     <nav className="nav">
 
@@ -20,12 +28,12 @@ const Nav = () => {
         else if (item.type === "button") {
           return (
             <Fragment key={index}>
-              <button className={item.className} key={index}>
+              <button onClick={btnResourcesOnClick} className={item.className} key={index}>
                 <span>{item.contentText}</span>
                 <img src={item.imgSrc} alt={item.imgAlt} />
 
                 {/* ----------- Resources Items ----------- */}
-                <div className={item.resourcesItemsClassNames}>
+                <div className={item.resourcesItemsClassNames + " " + resourcesItemsClass}>
 
                   {item.resourcesItems.map((resourcesItem, index) => {
                     return (

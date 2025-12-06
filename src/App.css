@@ -137,11 +137,13 @@ header {
 
 .resourcesItems {
   border-radius: 6px;
+  background-color: #ffffff;
   box-shadow: 0px 0px 5px 0px #888888;
 
   position: absolute;
   top: 40px;
   left: 0px;
+  z-index: 1;
 
   width: 200px;
 
@@ -156,7 +158,7 @@ header {
   width: 100%;
   padding: 10px 16px;
   text-transform: capitalize;
-  transition: background-color 0.2s ease-in-out;
+  transition: background-color 0.1s ease-in-out;
 }
 
 .resourcesItems a:hover {
@@ -186,6 +188,48 @@ header {
 
 .btn-language-switcher img:first-child {
   width: 25px;
+}
+
+.btn-language-switcher-wrap {
+  position: relative;
+}
+
+.languages {
+  overflow: hidden;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0px 0px 5px 0px #888888;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  position: absolute;
+  top: 50px;
+  left: 0;
+  z-index: 1;
+}
+
+.languages img {
+  display: block;
+  width: 25px;
+  aspect-ratio: 2/1;
+  object-fit: cover;
+}
+
+.languages button {
+  padding: 10px 30px;
+  display: flex;
+  justify-content: center;
+  gap: 0 10px;
+}
+
+.languages button:hover {
+  background-color: rgb(213, 226, 240);
+}
+
+.languages-inactive {
+  display: none;
 }
 
 /* ================================================================ */
@@ -690,6 +734,66 @@ header {
   grid-column: 2/3;
   font-size: 15px;
   color: #1f2937;
+}
+
+/* ================================================================ */
+/* Meet Our Team */
+
+.section-team {
+  padding: 40px 0 40px;
+}
+
+.section-team-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px 0;
+}
+
+.section-team-title {
+  text-align: center;
+  font-size: 32px;
+  color: #1c1c1c;
+}
+
+.team-list {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.team-list-item {
+  cursor: pointer;
+  background-color: #FEF7EB;
+  overflow: hidden;
+  border: 1px solid rgba(21, 96, 198, 1);
+  border-radius: 20px;
+  padding: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px 0;
+
+  transition: transform 0.2s ease;
+}
+
+.team-list-item:hover {
+  transform: scale(1.05);
+}
+
+.team-list-item h5 {
+  font-size: 16px;
+  color: #1c1c1c;
+}
+
+.team-list-img-wrap {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.team-list-img-wrap img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
 }
 
 /* ================================================================ */

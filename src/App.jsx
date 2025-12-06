@@ -4,15 +4,17 @@ import Hero from "./Components/Hero";
 import SectionCourseFields from "./Components/SectionCourseFields";
 import SectionCourses from "./Components/SectionCourses";
 import SectionAcademyAdvantages from "./Components/SectionAcademyAdvantages";
+import SectionTeam from "./Components/SectionTeam";
 
 const App = () => {
   return (
     <>
-      <Header></Header>
-      <Hero></Hero>
-      <SectionCourseFields></SectionCourseFields>
-      <SectionCourses></SectionCourses>
-      <SectionAcademyAdvantages></SectionAcademyAdvantages>
+      <Header />
+      <Hero />
+      <SectionCourseFields />
+      <SectionCourses />
+      <SectionAcademyAdvantages />
+      <SectionTeam />
     </>
   );
 };

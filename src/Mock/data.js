@@ -9,7 +9,7 @@ export const navItems = [
     className: "btn-resources",
     imgSrc: "../../../public/icons/arrow.png",
     imgAlt: "arrow",
-    resourcesItemsClassNames: "resourcesItems resourcesItems-inactive",
+    resourcesItemsClassNames: "resourcesItems",
     resourcesItems: [
       { type: "link", contentText: "blog", href: "#" },
       { type: "link", contentText: "news", href: "#" },
@@ -162,4 +162,119 @@ export const academyAdvantages = [
     description:
       "Our office located in the city center provides convenience for students in terms of transport.",
   },
+];
+
+export const teamData = [
+  {
+    id: 1,
+    name: "Gündüz Heydarov",
+    role: "Python Back-End Development Teacher",
+    imgSrc: "../../public/images/gunduz-heydarov.jpeg",
+    imgAlt: "Gündüz Heydarov"
+  },
+  {
+    id: 2,
+    name: "Mammadali Mammadaliyev",
+    role: "Python Back-End Development Teacher",
+    imgSrc: "../../public/images/mammadali-mammadaliyev.jpeg",
+    imgAlt: "Mammadali Mammadaliyev"
+  },
+  {
+    id: 3,
+    name: "Vahid Teymurlu",
+    role: "Data Analytics Teacher",
+    imgSrc: "../../public/images/vahid-teymurlu.jpeg",
+    imgAlt: "Vahid Teymurlu"
+  },
+  {
+    id: 4,
+    name: "Gülnara Daşdemirova",
+    role: "Microsoft Office Programs Teacher",
+    imgSrc: "../../public/images/gulnara-dashdemirova.jpeg",
+    imgAlt: "Gülnara Daşdemirova"
+  },
+  {
+    id: 5,
+    name: "Murad Orucov",
+    role: "Full Stack Development Teacher",
+    imgSrc: "../../public/images/murad-orucov.jpeg",
+    imgAlt: "Murad Orucov"
+  },
+  {
+    id: 6,
+    name: "Ramin Mammedzade",
+    role: "Full Stack Development Teacher",
+    imgSrc: "../../public/images/ramin-mammedzade.jpeg",
+    imgAlt: "Ramin Mammedzade"
+  },
+  {
+    id: 7,
+    name: "Şamil Vasiyev",
+    role: "Full Stack Development Teacher",
+    imgSrc: "../../public/images/shamil-vasiyev.jpeg",
+    imgAlt: "Şamil Vasiyev"
+  },
+  {
+    id: 8,
+    name: "Müşviq Manafli",
+    role: "Java Back-End Development Teacher",
+    imgSrc: "../../public/images/mushviq-manafli.jpeg",
+    imgAlt: "Müşviq Manafli"
+  },
+  {
+    id: 9,
+    name: "Hüseynağa Qurbanov",
+    role: "Practical Computer Knowledge Teacher",
+    imgSrc: "../../public/images/huseynaga-qurbanov.jpeg",
+    imgAlt: "Hüseynağa Qurbanov"
+  },
+  {
+    id: 10,
+    name: "Ceyhun Şerafxanov",
+    role: "IT Help Desk Teacher",
+    imgSrc: "../../public/images/ceyhun-sherafxanov.jpeg",
+    imgAlt: "Ceyhun Şerafxanov"
+  },
+  {
+    id: 11,
+    name: "Arif Muxtarov",
+    role: "IT Help Desk Teacher",
+    imgSrc: "../../public/images/arif-muxtarov.jpeg",
+    imgAlt: "Arif Muxtarov"
+  },
+  {
+    id: 12,
+    name: "Tural Kerimov",
+    role: "IT Help Desk Teacher",
+    imgSrc: "../../public/images/tural-kerimov.jpeg",
+    imgAlt: "Tural Kerimov"
+  },
+  {
+    id: 13,
+    name: "Nazlı İbrahimli",
+    role: "English Teacher",
+    imgSrc: "../../public/images/nazli-ibrahimli.jpeg",
+    imgAlt: "Nazlı İbrahimli"
+  },
+  {
+    id: 14,
+    name: "Nicat Babayev",
+    role: "Cybersecurity Teacher",
+    imgSrc: "../../public/images/nicat-babayev.jpeg",
+    imgAlt: "Nicat Babayev"
+  },
+  {
+    id: 15,
+    name: "Hüseyn Rüstəmli",
+    role: "Java Back-End Programming Mentor",
+    imgSrc: "../../public/images/huseyn-rustemli.jpeg",
+    imgAlt: "Hüseyn Rüstəmli"
+  },
+  {
+    id: 16,
+    name: "Yusif Teymurlu",
+    role: "Python Back-End Development Mentor",
+    imgSrc: "../../public/images/yusif-teymurlu.jpeg",
+    imgAlt: "Yusif Teymurlu"
+  }
 ];
